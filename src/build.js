@@ -6,10 +6,12 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
+const BASE = 'https://portava.github.io/suzy-nails/';
+const LOC = { en: 'en_US', ko: 'ko_KR', zh: 'zh_CN', ja: 'ja_JP', vi: 'vi_VN' };
 const pages = { en: 'index.html', ko: 'ko.html', zh: 'zh.html', ja: 'ja.html', vi: 'vi.html' };
 const alt = Object.entries(pages)
-  .map(([l, f]) => `<link rel="alternate" hreflang="${l === 'zh' ? 'zh-Hans' : l}" href="${f}">`)
-  .concat('<link rel="alternate" hreflang="x-default" href="index.html">').join('\n');
+  .map(([l, f]) => `<link rel="alternate" hreflang="${l === 'zh' ? 'zh-Hans' : l}" href="${BASE}${f === 'index.html' ? '' : f}">`)
+  .concat(`<link rel="alternate" hreflang="x-default" href="${BASE}">`).join('\n');
 
 (async () => {
   const browser = await chromium.launch();
@@ -22,7 +24,16 @@ const alt = Object.entries(pages)
       document.querySelectorAll('#heroSlides img.on').forEach(e => e.classList.remove('on'));
       return '<!doctype html>\n' + document.documentElement.outerHTML;
     });
-    fs.writeFileSync(path.join(root, file), html.replace('<!--ALT_LINKS-->', alt));
+    const meta = await page.evaluate(() => ({ t: document.title, d: document.querySelector('meta[name=description]').content }));
+    const url = BASE + (file === 'index.html' ? '' : file);
+    const esc = v => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    const seo = [`<link rel="canonical" href="${url}">`, alt,
+      `<meta property="og:url" content="${url}">`, `<meta property="og:title" content="${esc(meta.t)}">`,
+      `<meta property="og:description" content="${esc(meta.d)}">`, `<meta property="og:locale" content="${LOC[lang]}">`,
+      `<meta property="og:site_name" content="Suzy Nails &amp; Total Care">`,
+      `<meta name="twitter:card" content="summary_large_image">`, `<meta name="twitter:title" content="${esc(meta.t)}">`,
+      `<meta name="twitter:description" content="${esc(meta.d)}">`, `<meta name="twitter:image" content="${BASE}images/storefront.jpg">`].join('\n');
+    fs.writeFileSync(path.join(root, file), html.replace('<!--ALT_LINKS-->', seo));
     console.log('built', file);
   }
   await browser.close();

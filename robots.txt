@@ -1,3 +1,5 @@
 # Welcome all search engines and AI assistants (Google, Bing, ChatGPT, Claude, Perplexity, etc.)
 User-agent: *
 Allow: /
+
+Sitemap: https://portava.github.io/suzy-nails/sitemap.xml
