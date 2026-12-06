@@ -21,7 +21,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp -r *.html robots.txt llms.txt sitemap.xml favicon.svg CNAME images icons video _site/
+          cp -r *.html robots.txt llms.txt sitemap.xml favicon.svg CNAME brand images icons video _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
