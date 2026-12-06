@@ -21,7 +21,7 @@
 - VIP 14-step barbershop full spa, 90 min (foot wash, facial cleansing, nail care, shave, facial massage, cucumber mask, ear cleaning, foot/arm/back massage, shampoo, face wash, head/neck/shoulder massage, hair drying): 400,000
 
 ## Pages
-Website: https://portava.github.io/suzy-nails/
+Website: https://suzynails.salon/
 - English: index.html
 - 한국어: ko.html
 - 中文: zh.html
