@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" role="img" aria-label="Suzy Nails &amp; Total Care">
+  <g transform="translate(80 80)">
+    <circle r="66" fill="#b5552f"/>
+    <circle r="58" fill="none" stroke="#faf6f1" stroke-width="1.5" opacity=".6"/>
+    <!-- nail / petal mark -->
+    <path d="M0-40C16-40 24-26 24-8V22C24 34 13 42 0 42S-24 34-24 22V-8C-24-26-16-40 0-40Z" fill="#faf6f1"/>
+    <path d="M0-30C10-30 15-21 15-9V6C15 10 8 12 0 12S-15 10-15 6V-9C-15-21-10-30 0-30Z" fill="#e7b9a0"/>
+    <path d="M-8-22C-5-27 3-28 6-24" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="168" y="88" font-family="'Playfair Display',Georgia,serif" font-size="64" font-weight="600" letter-spacing="6" fill="#8e3f20">SUZY</text>
+  <text x="171" y="122" font-family="'Noto Sans KR',Helvetica,Arial,sans-serif" font-size="17" letter-spacing="5.2" fill="#7a6a60">NAILS &amp; TOTAL CARE</text>
+</svg>
