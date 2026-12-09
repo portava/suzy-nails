@@ -272,11 +272,11 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 #intro svg{width:min(72vw,340px);height:auto}
 #intro .nm{font:600 22px/1.2 Georgia,serif;letter-spacing:.12em;color:#7a4b3a}
 #intro .tg{font:14px/1.3 sans-serif;color:#a07a68;letter-spacing:.06em}
-#intro .th{animation:rub 1.4s ease-in-out infinite alternate}
-#intro .sp{animation:rub 1.4s ease-in-out infinite alternate,fd .7s ease-in-out infinite alternate}
+#intro .th{animation:sw 1.3s ease-in-out infinite alternate;transform-origin:135px 134px}
+#intro .tb{animation:sw 1.3s ease-in-out infinite alternate;transform-origin:135px 134px}
 #intro .bk{animation:br 2.2s ease-in-out infinite}
-@keyframes rub{0%{transform:translate(-14px,0)}50%{transform:translate(0,2px)}100%{transform:translate(14px,0)}}
-@keyframes fd{0%{opacity:.15}100%{opacity:.8}}
+@keyframes rub{0%{transform:translateX(-14px)}100%{transform:translateX(26px)}}
+@keyframes sw{0%{transform:translateX(-10px) rotate(-2deg)}100%{transform:translateX(14px) rotate(2.5deg)}}
 @keyframes br{50%{transform:scaleY(1.06)}}
 #intro .ld{font:600 13px/1 sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a07a68;margin-top:4px}
 #intro .hd{position:relative;display:flex;align-items:flex-end;gap:7px;height:96px;margin-top:2px}
@@ -292,13 +292,23 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 @keyframes sh{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style>
-<svg viewBox="0 0 300 200"><ellipse cx="150" cy="190" rx="130" ry="5" fill="#ead8cc"/>
-<g class="th"><path d="M114 128 118 56q17-10 34 0l4 72z" fill="#7a4b3a"/><circle cx="135" cy="34" r="13" fill="#e7b493"/><path d="M122 32q13-18 26 0q-3-9-13-10q-10 1-13 10z" fill="#3b2a24"/><circle cx="135" cy="19" r="6" fill="#3b2a24"/></g>
-<rect x="28" y="128" width="244" height="9" rx="4" fill="#c99d86"/><path d="M48 137v48M252 137v48" stroke="#b5866f" stroke-width="6" stroke-linecap="round"/>
-<rect x="22" y="121" width="30" height="9" rx="4" fill="#fff"/><circle cx="44" cy="112" r="13" fill="#f1c9ad"/><path d="M33 106q11-13 23-2q-4 10-23 2z" fill="#3b2a24"/>
-<g class="bk" style="transform-origin:120px 128px"><ellipse cx="118" cy="117" rx="62" ry="12" fill="#f1c9ad"/></g><rect x="170" y="111" width="96" height="16" rx="8" fill="#f1c9ad"/><rect x="160" y="104" width="54" height="24" rx="7" fill="#fff"/>
-<g class="th"><path d="M122 58 106 104M148 58 140 104" stroke="#7a4b3a" stroke-width="9" stroke-linecap="round"/><path d="M110 96l-4 8M144 96l-4 8" stroke="#e7b493" stroke-width="8" stroke-linecap="round"/><ellipse cx="104" cy="106" rx="9" ry="4.5" fill="#e7b493"/><ellipse cx="139" cy="106" rx="9" ry="4.5" fill="#e7b493"/></g>
-<g class="sp" fill="none" stroke="#c98f6f" stroke-width="2" stroke-linecap="round"><path d="M92 96q12-7 24 0"/><path d="M128 96q12-7 24 0"/></g>
+<svg viewBox="0 0 300 200" role="presentation"><defs>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d3b9"/><stop offset="1" stop-color="#e2ad8c"/></linearGradient>
+<linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c79a82"/><stop offset="1" stop-color="#a67560"/></linearGradient>
+<linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5642"/><stop offset="1" stop-color="#6d4031"/></linearGradient>
+<radialGradient id="oil" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="150" cy="191" rx="132" ry="5" fill="#ead8cc"/>
+<g class="tb"><path d="M112 58q8-8 26-8t22 10l10 78H106z" fill="url(#sl)"/><path d="M127 50q6-6 12 0l-2 10h-8z" fill="#e7b493"/><ellipse cx="133" cy="38" rx="12" ry="13.5" fill="url(#sk)"/><path d="M121 36q1-16 14-14q11 2 11 14q-4-8-12-9q-9 0-13 9z" fill="#2f211c"/><circle cx="133" cy="20" r="7" fill="#2f211c"/><path d="M127 43q6 4 11 0" stroke="#c9826a" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>
+<path d="M62 142v46M238 142v46" stroke="#946450" stroke-width="7" stroke-linecap="round"/><path d="M62 188h-8M238 188h8" stroke="#946450" stroke-width="3" stroke-linecap="round"/>
+<rect x="28" y="132" width="244" height="14" rx="7" fill="url(#tb)"/><rect x="28" y="132" width="244" height="3" rx="1.5" fill="#fff" opacity=".25"/>
+<rect x="32" y="124" width="34" height="10" rx="5" fill="#f5efe9"/><rect x="38" y="127" width="22" height="3" rx="1.5" fill="#d9cdc4"/>
+<g class="bk" style="transform-origin:150px 133px"><path d="M62 122c8-9 20-17 34-17 28 1 56 8 82 8 12 0 18-3 28-1v22H62z" fill="url(#sk)"/><path d="M104 108c20 4 40 7 62 8" stroke="#d99f80" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/><ellipse cx="120" cy="109" rx="34" ry="5" fill="url(#oil)"/><ellipse cx="150" cy="114" rx="26" ry="4.5" fill="url(#oil)" opacity=".8"/></g>
+<circle cx="46" cy="119" r="10.5" fill="url(#sk)"/><path d="M35 117q1-12 12-11q9 1 10 8q-8-5-12-1q-5 1-10 4z" fill="#3b2a24"/><path d="M54 124q6 2 10-1" stroke="#d99f80" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M176 114c14-6 34-8 50-3 20 5 34 14 44 19v6H176z" fill="#fff"/><path d="M190 112c3 8 3 16 2 24M214 111c3 9 3 18 2 25M240 118c2 7 2 14 0 18" stroke="#e5dcd4" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M176 114c14-6 34-8 50-3" stroke="#f2ebe4" stroke-width="2" fill="none"/>
+<path d="M270 128q10 2 14 7q-8 4-14 1z" fill="url(#sk)"/>
+<path d="M88 112c-2 14-2 26 0 38" stroke="url(#sk)" stroke-width="9" stroke-linecap="round" fill="none"/><ellipse cx="88" cy="153" rx="5.5" ry="7" fill="url(#sk)"/>
+<g class="th"><path d="M122 58 116 82" stroke="#7d4a39" stroke-width="12" stroke-linecap="round"/><path d="M116 82 110 100" stroke="#eab594" stroke-width="8" stroke-linecap="round"/><path d="M146 58 150 82" stroke="#7d4a39" stroke-width="12" stroke-linecap="round"/><path d="M150 82 152 102" stroke="#eab594" stroke-width="8" stroke-linecap="round"/>
+<path d="M102 104q8-6 16-2l1 5q-8 5-16 2z" fill="#eab594"/><path d="M144 105q8-6 16-2l1 5q-8 5-16 2z" fill="#eab594"/><path d="M104 101l-4-3M108 100l-3-3M112 100l-1-4M146 102l-3-3M150 101l-2-4M154 101v-4" stroke="#eab594" stroke-width="2.4" stroke-linecap="round"/></g>
 </svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div><div class="ld" id="ldt">Loading</div><div class="hd" role="presentation"><span class="fg" style="--k:0;height:72px"><b></b></span><span class="fg" style="--k:1;height:86px"><b></b></span><span class="fg" style="--k:2;height:96px"><b></b></span><span class="fg" style="--k:3;height:84px"><b></b></span><span class="fg" style="--k:4;height:62px"><b></b></span><span class="bsh"><i></i></span></div>
 <script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;var L={ko:'로딩 중',zh:'加载中',ja:'読み込み中',vi:'Đang tải'}[document.documentElement.lang];if(L)document.getElementById('ldt').textContent=L;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},3500)})()</script></div>
 <header><div class="wrap nav">
