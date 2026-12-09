@@ -272,20 +272,21 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 #intro svg{width:min(72vw,340px);height:auto}
 #intro .nm{font:600 22px/1.2 Georgia,serif;letter-spacing:.12em;color:#7a4b3a}
 #intro .tg{font:14px/1.3 sans-serif;color:#a07a68;letter-spacing:.06em}
-#intro .hL{animation:mL 1.1s ease-in-out infinite alternate}
-#intro .hR{animation:mR 1.1s ease-in-out infinite alternate}
+#intro .th{animation:rub 1.4s ease-in-out infinite alternate}
+#intro .sp{animation:rub 1.4s ease-in-out infinite alternate,fd .7s ease-in-out infinite alternate}
 #intro .bk{animation:br 2.2s ease-in-out infinite}
-@keyframes mL{0%{transform:translate(0,-34px)}100%{transform:translate(10px,30px)}}
-@keyframes mR{0%{transform:translate(0,30px)}100%{transform:translate(-10px,-34px)}}
-@keyframes br{50%{transform:scaleX(1.02)}}
+@keyframes rub{0%{transform:translate(-14px,0)}50%{transform:translate(0,2px)}100%{transform:translate(14px,0)}}
+@keyframes fd{0%{opacity:.15}100%{opacity:.8}}
+@keyframes br{50%{transform:scaleY(1.06)}}
 @media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style>
-<svg viewBox="0 0 300 200"><ellipse cx="150" cy="186" rx="130" ry="6" fill="#ead8cc"/>
-<rect x="20" y="150" width="260" height="22" rx="8" fill="#d9b8a6"/>
-<g class="bk" style="transform-origin:150px 120px"><ellipse cx="150" cy="122" rx="105" ry="34" fill="#f1c9ad"/><path d="M150 92v60" stroke="#e2ad8f" stroke-width="3" stroke-linecap="round"/><path d="M120 160q30-10 60 0" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" opacity=".9"/></g>
-<circle cx="268" cy="118" r="20" fill="#f1c9ad"/><path d="M252 104q16-14 32 0" fill="#3b2a24"/>
-<g class="hL"><ellipse cx="118" cy="118" rx="16" ry="11" fill="#e7b493"/></g>
-<g class="hR"><ellipse cx="182" cy="118" rx="16" ry="11" fill="#e7b493"/></g>
+<svg viewBox="0 0 300 200"><ellipse cx="150" cy="190" rx="130" ry="5" fill="#ead8cc"/>
+<g class="th"><path d="M114 128 118 56q17-10 34 0l4 72z" fill="#7a4b3a"/><circle cx="135" cy="34" r="13" fill="#e7b493"/><path d="M122 32q13-18 26 0q-3-9-13-10q-10 1-13 10z" fill="#3b2a24"/><circle cx="135" cy="19" r="6" fill="#3b2a24"/></g>
+<rect x="28" y="128" width="244" height="9" rx="4" fill="#c99d86"/><path d="M48 137v48M252 137v48" stroke="#b5866f" stroke-width="6" stroke-linecap="round"/>
+<rect x="22" y="121" width="30" height="9" rx="4" fill="#fff"/><circle cx="44" cy="112" r="13" fill="#f1c9ad"/><path d="M33 106q11-13 23-2q-4 10-23 2z" fill="#3b2a24"/>
+<g class="bk" style="transform-origin:120px 128px"><ellipse cx="118" cy="117" rx="62" ry="12" fill="#f1c9ad"/></g><rect x="170" y="111" width="96" height="16" rx="8" fill="#f1c9ad"/><rect x="160" y="104" width="54" height="24" rx="7" fill="#fff"/>
+<g class="th"><path d="M122 58 106 104M148 58 140 104" stroke="#7a4b3a" stroke-width="9" stroke-linecap="round"/><path d="M110 96l-4 8M144 96l-4 8" stroke="#e7b493" stroke-width="8" stroke-linecap="round"/><ellipse cx="104" cy="106" rx="9" ry="4.5" fill="#e7b493"/><ellipse cx="139" cy="106" rx="9" ry="4.5" fill="#e7b493"/></g>
+<g class="sp" fill="none" stroke="#c98f6f" stroke-width="2" stroke-linecap="round"><path d="M92 96q12-7 24 0"/><path d="M128 96q12-7 24 0"/></g>
 </svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div>
 <script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;if(sessionStorage.getItem('si')){e.remove();return}sessionStorage.setItem('si',1);setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},2500)})()</script></div>
 <header><div class="wrap nav">
