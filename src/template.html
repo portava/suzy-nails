@@ -282,9 +282,9 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 #intro .hd{position:relative;display:flex;align-items:flex-end;gap:7px;height:96px;margin-top:2px}
 #intro .fg{position:relative;width:34px;border-radius:17px 17px 8px 8px;background:#f1c9ad;box-shadow:inset -4px 0 0 rgba(0,0,0,.05)}
 #intro .fg b{position:absolute;left:5px;right:5px;top:5px;height:24px;border-radius:12px 12px 6px 6px;background:#fbe6dc;border:1.5px solid #e2b9a6;overflow:hidden}
-#intro .fg b::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ff8fa8,#d9446b);transform:translateY(101%);animation:pn .4s ease-out forwards;animation-delay:calc(var(--k)*.4s + .25s)}
-#intro .fg b::before{content:"";position:absolute;z-index:1;left:4px;top:3px;width:4px;height:9px;border-radius:3px;background:rgba(255,255,255,.6);opacity:0;animation:sh .2s forwards;animation-delay:calc(var(--k)*.4s + .6s)}
-#intro .bsh{position:absolute;left:-2px;top:-34px;width:0;height:0;animation:bm 1.65s linear forwards}
+#intro .fg b::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ff8fa8,#d9446b);transform:translateY(101%);animation:pn .4s ease-out forwards;animation-delay:calc(var(--k)*.58s + .35s)}
+#intro .fg b::before{content:"";position:absolute;z-index:1;left:4px;top:3px;width:4px;height:9px;border-radius:3px;background:rgba(255,255,255,.6);opacity:0;animation:sh .2s forwards;animation-delay:calc(var(--k)*.58s + .75s)}
+#intro .bsh{position:absolute;left:-2px;top:-34px;width:0;height:0;animation:bm 2.4s linear forwards}
 #intro .bsh i{position:absolute;left:0;top:0;width:10px;height:44px;border-radius:5px;background:linear-gradient(#8a5a44 0 62%,#c0c4cc 62% 72%,#d9446b 72%);transform-origin:5px 44px;transform:rotate(28deg);animation:bb .4s ease-in-out infinite alternate}
 @keyframes bm{to{transform:translateX(164px)}}
 @keyframes bb{to{transform:rotate(36deg) translateY(2px)}}
@@ -300,7 +300,7 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 <g class="th"><path d="M122 58 106 104M148 58 140 104" stroke="#7a4b3a" stroke-width="9" stroke-linecap="round"/><path d="M110 96l-4 8M144 96l-4 8" stroke="#e7b493" stroke-width="8" stroke-linecap="round"/><ellipse cx="104" cy="106" rx="9" ry="4.5" fill="#e7b493"/><ellipse cx="139" cy="106" rx="9" ry="4.5" fill="#e7b493"/></g>
 <g class="sp" fill="none" stroke="#c98f6f" stroke-width="2" stroke-linecap="round"><path d="M92 96q12-7 24 0"/><path d="M128 96q12-7 24 0"/></g>
 </svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div><div class="ld" id="ldt">Loading</div><div class="hd" role="presentation"><span class="fg" style="--k:0;height:72px"><b></b></span><span class="fg" style="--k:1;height:86px"><b></b></span><span class="fg" style="--k:2;height:96px"><b></b></span><span class="fg" style="--k:3;height:84px"><b></b></span><span class="fg" style="--k:4;height:62px"><b></b></span><span class="bsh"><i></i></span></div>
-<script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;var L={ko:'로딩 중',zh:'加载中',ja:'読み込み中',vi:'Đang tải'}[document.documentElement.lang];if(L)document.getElementById('ldt').textContent=L;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},2500)})()</script></div>
+<script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;var L={ko:'로딩 중',zh:'加载中',ja:'読み込み中',vi:'Đang tải'}[document.documentElement.lang];if(L)document.getElementById('ldt').textContent=L;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},3500)})()</script></div>
 <header><div class="wrap nav">
   <a class="logo" href="#top" aria-label="Suzy Nails"><span class="lw">Suzy</span><span class="ln">NAILS</span></a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
