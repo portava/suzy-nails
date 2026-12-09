@@ -292,6 +292,12 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 @keyframes rub{0%{transform:translate(-14px,0)}50%{transform:translate(0,2px)}100%{transform:translate(14px,0)}}
 @keyframes fd{0%{opacity:.15}100%{opacity:.8}}
 @keyframes br{50%{transform:scaleY(1.06)}}
+#intro .nb{display:flex;gap:10px;margin-top:6px}
+#intro .nb i{position:relative;display:block;width:22px;height:32px;border-radius:11px 11px 6px 6px;background:#f1d9cc;border:1.5px solid #e2b9a6;overflow:hidden}
+#intro .nb i::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ff8fa8,#d9446b);transform:translateY(101%);animation:pn .5s ease-out forwards;animation-delay:calc(var(--k)*.45s)}
+#intro .nb i::before{content:"";position:absolute;z-index:1;left:4px;top:4px;width:4px;height:12px;border-radius:3px;background:rgba(255,255,255,.55);opacity:0;animation:sh .3s ease-out forwards;animation-delay:calc(var(--k)*.45s + .4s)}
+@keyframes pn{to{transform:translateY(0)}}
+@keyframes sh{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style>
 <svg viewBox="0 0 300 200"><ellipse cx="150" cy="190" rx="130" ry="5" fill="#ead8cc"></ellipse>
@@ -301,8 +307,8 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 <g class="bk" style="transform-origin:120px 128px"><ellipse cx="118" cy="117" rx="62" ry="12" fill="#f1c9ad"></ellipse></g><rect x="170" y="111" width="96" height="16" rx="8" fill="#f1c9ad"></rect><rect x="160" y="104" width="54" height="24" rx="7" fill="#fff"></rect>
 <g class="th"><path d="M122 58 106 104M148 58 140 104" stroke="#7a4b3a" stroke-width="9" stroke-linecap="round"></path><path d="M110 96l-4 8M144 96l-4 8" stroke="#e7b493" stroke-width="8" stroke-linecap="round"></path><ellipse cx="104" cy="106" rx="9" ry="4.5" fill="#e7b493"></ellipse><ellipse cx="139" cy="106" rx="9" ry="4.5" fill="#e7b493"></ellipse></g>
 <g class="sp" fill="none" stroke="#c98f6f" stroke-width="2" stroke-linecap="round"><path d="M92 96q12-7 24 0"></path><path d="M128 96q12-7 24 0"></path></g>
-</svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div>
-<script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},5000)})()</script></div>
+</svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div><div class="nb" role="presentation"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
+<script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},2500)})()</script></div>
 <header><div class="wrap nav">
   <a class="logo" href="#top" aria-label="Suzy Nails"><span class="lw">Suzy</span><span class="ln">NAILS</span></a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
