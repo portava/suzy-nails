@@ -286,12 +286,28 @@ footer{background:var(--ink);color:#d9cfc7;padding:28px 0;font-size:14px;text-al
 @keyframes bb{to{transform:rotate(36deg) translateY(2px)}}
 @keyframes pn{to{transform:translateY(0)}}
 @keyframes sh{to{opacity:1}}
-#intro .ph0{width:min(86vw,420px);aspect-ratio:1000/642;overflow:hidden;border-radius:18px;box-shadow:0 10px 28px rgba(122,75,58,.22)}
-#intro .ph0 img{display:block;width:100%;height:100%;object-fit:cover;animation:kb 3.6s ease-out forwards}
-@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-2%,1%)}}
+#intro .la{width:min(80vw,360px);height:auto}
+#intro .dr *,#intro .dr>*{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1s ease-out forwards;animation-delay:var(--d)}
+#intro .oil{stroke-dasharray:.18 .82;stroke-dashoffset:0;animation:of 1.4s linear infinite;opacity:.9}
+#intro .o2{animation-duration:1.8s;animation-direction:reverse}
+#intro .hA{animation:ma 1.3s ease-in-out 1.2s infinite alternate}
+#intro .hB{animation:mb 1.3s ease-in-out 1.4s infinite alternate}
+@keyframes dr{to{stroke-dashoffset:0}}
+@keyframes of{to{stroke-dashoffset:-1}}
+@keyframes ma{from{transform:translateX(-6px)}to{transform:translateX(52px)}}
+@keyframes mb{from{transform:translateX(52px)}to{transform:translateX(-6px)}}
 @media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style>
-<div class="ph0"><img src="images/massage.jpg" width="1000" height="642" alt="" decoding="async"></div><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div><div class="ld" id="ldt">Loading</div><div class="hd" role="presentation"><span class="fg" style="--k:0;height:72px"><b></b></span><span class="fg" style="--k:1;height:86px"><b></b></span><span class="fg" style="--k:2;height:96px"><b></b></span><span class="fg" style="--k:3;height:84px"><b></b></span><span class="fg" style="--k:4;height:62px"><b></b></span><span class="bsh"><i></i></span></div>
+<svg class="la" viewBox="0 0 300 200" role="presentation" fill="none" stroke="#7a4b3a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<g class="dr" style="--d:0s"><path pathLength="1" d="M18 152H282"/><path pathLength="1" d="M52 152v34M248 152v34"/></g>
+<g class="dr" style="--d:.15s"><circle pathLength="1" cx="46" cy="134" r="12"/><path pathLength="1" d="M34 133c-1-11 7-17 16-14 4 1 7 4 8 8"/></g>
+<g class="dr" style="--d:.35s"><path pathLength="1" d="M58 128c14-12 30-20 52-21 36-2 64 8 94 6 24-2 40 6 58 20v19"/><path pathLength="1" d="M186 116c14-8 30-8 44 0M204 114c2 10 2 22 0 36M226 118c3 9 3 22 1 34"/></g>
+<path class="oil" pathLength="1" d="M72 118c18-8 36-10 54-8s34 6 52 5 28-2 36-2" stroke="#e58aa0" stroke-width="3"/>
+<path class="oil o2" pathLength="1" d="M82 128c22-5 44-6 66-4s42 2 60-1" stroke="#f0b2c0" stroke-width="2.4"/>
+<g class="hA"><g class="dr" style="--d:1s"><path pathLength="1" d="M100 12 110 84C107 92 108 98 113 101L152 103C162 103 166 98 161 93C156 89 150 89 144 89L120 87 114 12"/><path pathLength="1" d="M99 30l15-3M136 94h20M136 98.500h22M126 88c2-5 9-5 11-1"/></g></g>
+<g class="hB"><g transform="translate(52 3)"><g class="dr" style="--d:1.2s"><path pathLength="1" d="M100 12 110 84C107 92 108 98 113 101L152 103C162 103 166 98 161 93C156 89 150 89 144 89L120 87 114 12"/><path pathLength="1" d="M99 30l15-3M136 94h20M136 98.500h22M126 88c2-5 9-5 11-1"/></g></g></g>
+<g class="dr" style="--d:1.6s" stroke="#e58aa0" stroke-width="2"><path pathLength="1" d="M236 60v10M231 65h10M262 82v8M258 86h8"/></g>
+</svg><div class="nm">SUZY NAILS</div><div class="tg">Premium Total Care</div><div class="ld" id="ldt">Loading</div><div class="hd" role="presentation"><span class="fg" style="--k:0;height:72px"><b></b></span><span class="fg" style="--k:1;height:86px"><b></b></span><span class="fg" style="--k:2;height:96px"><b></b></span><span class="fg" style="--k:3;height:84px"><b></b></span><span class="fg" style="--k:4;height:62px"><b></b></span><span class="bsh"><i></i></span></div>
 <script>(function(){var e=document.getElementById('intro');if(navigator.webdriver)return;var L={ko:'로딩 중',zh:'加载中',ja:'読み込み中',vi:'Đang tải'}[document.documentElement.lang];if(L)document.getElementById('ldt').textContent=L;setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove()},700)},3500)})()</script></div>
 <header><div class="wrap nav">
   <a class="logo" href="#top" aria-label="Suzy Nails"><span class="lw">Suzy</span><span class="ln">NAILS</span></a>
