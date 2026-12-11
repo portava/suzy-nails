@@ -19,6 +19,11 @@ const alt = Object.entries(pages)
   for (const [lang, file] of Object.entries(pages)) {
     await page.goto('file://' + path.join(__dirname, 'template.html') + '?lang=' + lang);
     // Remove things the script adds at runtime, so they are not doubled when the page loads.
+    await page.locator('#textMenu').evaluate((link, lang) => {
+      const labels = { en: 'Services and prices', ko: '서비스 및 가격', ja: 'サービスと料金', zh: '服务与价格', vi: 'Dịch vụ và giá' };
+      link.setAttribute('href', lang === 'en' ? 'ai.html' : `ai-${lang}.html`);
+      link.textContent = labels[lang];
+    }, lang);
     const html = await page.evaluate(() => {
       document.querySelectorAll('#social > *, #heroDots > *, #heroSlides .bg, #gmap iframe').forEach(e => e.remove());
       document.querySelectorAll('#heroSlides img.on').forEach(e => e.classList.remove('on'));
@@ -37,4 +42,5 @@ const alt = Object.entries(pages)
     console.log('built', file);
   }
   await browser.close();
+  require('child_process').execFileSync('python3', [path.join(__dirname, 'build-menus.py')]);
 })();
