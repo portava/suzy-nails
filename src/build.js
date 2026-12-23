@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const BASE = 'https://portava.github.io/suzy-nails/';
+const BASE = 'https://suzynails.salon/';
 const LOC = { en: 'en_US', ko: 'ko_KR', zh: 'zh_CN', ja: 'ja_JP', vi: 'vi_VN' };
 const pages = { en: 'index.html', ko: 'ko.html', zh: 'zh.html', ja: 'ja.html', vi: 'vi.html' };
 const alt = Object.entries(pages)

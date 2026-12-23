@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portava.github.io/suzy-nails/sitemap.xml
+Sitemap: https://suzynails.salon/sitemap.xml
