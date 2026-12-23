@@ -25,7 +25,7 @@
 <meta property="og:image" content="https://suzynails.salon/images/storefront.jpg">
 <meta property="og:image:alt" content="Suzy Nails &amp; Total Care storefront, 109 Trần Phú, Da Nang">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#b5122e">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="brand/icon-512.png">
 <script type="application/ld+json">
@@ -58,7 +58,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&amp;family=Noto+Sans+JP:wght@300;400;500&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=Noto+Sans+SC:wght@300;400;500&amp;family=Playfair+Display:ital,wght@1,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&amp;family=Noto+Serif+JP:wght@600&amp;family=Noto+Serif+KR:wght@600&amp;family=Noto+Serif+SC:wght@600&amp;family=Noto+Sans+JP:wght@300;400;500&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=Noto+Sans+SC:wght@300;400;500&amp;family=Playfair+Display:ital,wght@0,500;1,500;1,600&amp;display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="images/nails1.jpg">
 <style>
 /* Suzy Nails: cool white, ink and one lacquer red. Square corners everywhere. Red is only for prices, offers and actions. */
@@ -106,23 +106,6 @@ header{position:sticky;top:0;z-index:10;background:var(--bg)}
 .btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.line img{filter:none}
 .btn.line:hover{background:var(--ink);color:#fff}.btn.line:hover img{filter:invert(1)}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-/* Korean guests book on KakaoTalk first */
-html[lang=ko] .cta .kk{order:-1;background:var(--red);border-color:var(--red);color:#fff}html[lang=ko] .cta .kk img{filter:invert(1)}html[lang=ko] .cta .kk:hover{background:var(--red-d);border-color:var(--red-d)}
-html[lang=ko] .cta .wa{background:transparent;border-color:var(--ink);color:var(--ink)}html[lang=ko] .cta .wa img{filter:none}html[lang=ko] .cta .wa:hover{background:var(--ink);color:#fff}html[lang=ko] .cta .wa:hover img{filter:invert(1)}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(calc(100dvh - 72px),900px);background:var(--blush)}
-.hero-t{display:flex;flex-direction:column;justify-content:flex-end;padding:56px var(--gut) clamp(40px,5vw,76px) max(var(--gut),calc((100vw - 1560px)/2 + var(--gut)))}
-.hero h1{font-size:clamp(50px,7.1vw,110px);line-height:.98;letter-spacing:-.055em}
-.hero h1 span{display:block;white-space:nowrap}
-.hero h1 .nm{font-size:clamp(15px,1.2vw,18px);line-height:1.4;letter-spacing:0;font-weight:500;margin-bottom:22px}
-.hero p{max-width:44ch;margin:28px 0 34px;font-size:clamp(17px,1.35vw,20px)}
-.slides{position:relative;overflow:hidden;min-height:100%}
-.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity 1.6s ease,transform 7s ease-out}
-.slides img.on,.slides:not(:has(.on)) img:first-child{opacity:1;transform:none}
-.dots{position:absolute;left:18px;bottom:12px;display:flex;z-index:1}
-.dots button{width:44px;height:36px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
-.dots button::before{content:"";width:32px;height:2px;background:var(--ink);opacity:.3;transition:opacity .4s}.dots button.on::before{opacity:1}
 
 /* statement */
 .intro{font-size:clamp(28px,3.7vw,58px);line-height:1.24;letter-spacing:-.03em;max-width:24em;margin:0 0 clamp(52px,6.5vw,104px);text-wrap:balance}
@@ -142,10 +125,6 @@ html:is([lang=ko],[lang=ja],[lang=zh]) .intro{letter-spacing:-.01em;line-height:
 .tile h3{margin:20px 0 4px}.tile p{margin:0;color:var(--muted);font-size:16px;max-width:42ch}
 .more{display:inline-block;margin-top:10px;font-size:15px;font-weight:400;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 .tile:hover .more{color:var(--red)}
-
-/* film */
-.vid{margin-top:var(--gap);display:grid;grid-template-columns:1fr 1fr 1fr;height:clamp(420px,49.7vw,900px);background:var(--silk)}
-.vid>*{display:block;width:100%;height:100%;object-fit:cover;min-height:0}
 
 /* prices */
 #prices .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(32px,6vw,110px);grid-template-rows:auto auto auto 1fr}
@@ -252,13 +231,9 @@ body:not(.preview) :is(.ph,figure:has(>.ph)),body:not(.preview) .shotsw:not(:has
  body{font-size:16.5px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
  .nav{gap:8px;height:64px}html{scroll-padding-top:64px}.links.open{inset:64px 0 0}
  .langs a{padding:10px 5px;font-size:12.5px}.lw{font-size:26px}.ln{font-size:8.5px;letter-spacing:4px}
- .hero{grid-template-columns:1fr;min-height:0}
- .slides{order:-1;min-height:0;height:clamp(200px,calc(100svh - 524px),52svh)}
- .hero-t{padding:24px var(--gut) 28px}.hero h1{font-size:clamp(46px,14vw,84px)}.hero h1 .nm{margin-bottom:12px}.hero p{margin:12px 0 18px;line-height:1.5}.vid{grid-template-columns:1fr;height:auto}.vid>img{display:none}.more{font-size:14px;white-space:nowrap}.btn{min-height:54px}
+ .more{font-size:14px;white-space:nowrap}.btn{min-height:54px}
  .cta .btn{flex:1 1 100%}
  .hl{grid-template-columns:1fr 1fr;gap:28px 20px}.hl b{font-size:17px;line-height:1.35}.hl span{display:block;font-size:15px;line-height:1.5}
- .tiles{gap:34px 12px}.tile,.tile:nth-child(n){grid-column:span 6}.tile:nth-child(1),.tile:nth-child(2){grid-column:span 12}
- .pic{height:56vw}.tile:nth-child(-n+2) .pic{height:92vw}.tile h3{margin-top:14px}.tile p{font-size:15px;line-height:1.5}
  #prices .wrap{display:block}.tabs{margin-bottom:22px}.row{gap:18px;padding:18px 0}
  .extras,.info{grid-template-columns:1fr}.extras{gap:12px}.info{gap:22px}
  .arr{display:none}
@@ -275,6 +250,131 @@ body:not(.preview) :is(.ph,figure:has(>.ph)),body:not(.preview) .shotsw:not(:has
  }
 }
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero-t{display:flex;flex-direction:column}
+
+/* ===== Lacquer: the page wears one polish colour (--red), and photos sit in nail shapes ===== */
+@property --red{syntax:"<color>";inherits:true;initial-value:#b5122e}
+:root{--gap:clamp(96px,11vw,180px);--disp:"Playfair Display","Noto Serif KR",Georgia,serif;--nail:999px 999px 0 0;transition:--red .7s var(--ease)}
+html[lang=ja]{--disp:"Playfair Display","Noto Serif JP",Georgia,serif}html[lang=zh]{--disp:"Playfair Display","Noto Serif SC",Georgia,serif}
+body{overflow-x:clip}
+h2{font-family:var(--disp);font-style:italic;font-weight:500;font-size:clamp(52px,9vw,148px);line-height:1;letter-spacing:-.035em;padding-bottom:.08em}
+html:is([lang=ko],[lang=ja],[lang=zh]) h2{font-style:normal;font-weight:600;font-size:clamp(42px,6.6vw,104px);line-height:1.15}
+html[lang=vi] h2{line-height:1.16;font-size:clamp(46px,7.8vw,124px)}
+h1,h2,h3,.intro,.run{font-feature-settings:"lnum"}
+h3{font-family:var(--disp);font-size:clamp(23px,2vw,32px);font-weight:500}
+.btn{border-radius:99px}.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+header{background:var(--red);color:#fff}
+.links a{background-image:linear-gradient(#fff,#fff)}.langs a,.langs a:hover,.langs a.on{color:#fff}.mb span{background:#fff}
+header :focus-visible,.hero :focus-visible,.pick :focus-visible,#deals :focus-visible,footer :focus-visible{outline-color:#fff}
+
+/* opening */
+.hero{display:grid;grid-template-columns:minmax(0,31fr) minmax(0,69fr);grid-template-rows:auto minmax(0,1fr);column-gap:clamp(20px,3vw,56px);height:calc(100dvh - 72px);min-height:600px;max-height:1100px;padding:0 var(--gut);background:var(--red);color:#fff;overflow:hidden}
+.hero h1{grid-column:1/-1;font-family:var(--disp);font-style:italic;font-weight:500;font-size:min(9.7vw,21dvh,210px);line-height:1;letter-spacing:-.045em;white-space:nowrap;padding:.1em 0 .16em}
+.hero h1 .nm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.hero h1 span{display:inline}
+.hero-t{padding:0 0 clamp(32px,4vw,60px);justify-content:flex-end}
+.hero p{margin:0 0 28px;max-width:32ch;font-weight:400;text-wrap:balance}html[lang=ko] .hero .kk{order:-1}
+.hero .cta{flex-direction:column;align-items:flex-start}
+.hero .btn{background:transparent;border-color:#fff;color:#fff;min-width:264px}.hero .btn img{filter:invert(1)}
+.hero .btn:hover{background:var(--ink);border-color:var(--ink)}
+html:not([lang=ko]) .hero .wa,html[lang=ko] .hero .kk{background:#fff;color:var(--ink)}html:not([lang=ko]) .hero .wa img,html[lang=ko] .hero .kk img{filter:none}
+html:not([lang=ko]) .hero .wa:hover,html[lang=ko] .hero .kk:hover{color:#fff}.hero .btn:hover img{filter:invert(1)!important}
+.hand{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1vw,18px);align-items:end;min-height:0}
+.nail{position:relative;display:block;overflow:hidden;border-radius:var(--nail);height:var(--h);background:var(--ink)}
+.nail>*{width:100%;height:100%;object-fit:cover;display:block}
+/* wet-polish highlight */
+.sw::after{content:"";position:absolute;z-index:2;left:13%;top:9%;width:13%;height:46%;border-radius:99px;background:linear-gradient(#fff,#fff0);opacity:.55;filter:blur(3px);pointer-events:none}
+
+/* moving line of services */
+.run{overflow:hidden;background:var(--ink);color:#fff;padding:.32em 0 .42em;font:italic 500 clamp(34px,5vw,84px)/1.25 var(--disp);white-space:nowrap;display:flex}
+html:is([lang=ko],[lang=ja],[lang=zh]) .run{font-style:normal}
+.run div{flex:none;display:flex}.run span{padding-right:.9em}.run span:nth-child(even){color:#ffffff8c}
+
+/* statement fills with polish as it scrolls */
+.intro{font-family:var(--disp);font-weight:500;font-size:clamp(34px,5.4vw,92px);line-height:1.14;max-width:none}
+html:is([lang=ko],[lang=ja],[lang=zh]) .intro{font-size:clamp(30px,4.4vw,72px);line-height:1.35}
+.hl b{font-size:clamp(19px,1.6vw,24px);color:var(--red)}
+
+/* pick a polish */
+.pick{margin-top:var(--gap);padding:clamp(64px,8vw,130px) 0 0;background:var(--red);color:#fff;overflow:hidden}
+.pick .sub{color:#fff}
+.sws{margin-bottom:-64px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,26px);align-items:end;height:clamp(300px,38vw,640px)}
+.sw{position:relative;overflow:hidden;border:0;padding:0;cursor:pointer;border-radius:var(--nail);height:var(--h);background:linear-gradient(100deg,#0003,#fff2 38%,#0000 60%,#0004),var(--c);box-shadow:inset 0 0 0 1.5px #ffffff73;transition:transform .7s var(--ease),box-shadow .4s;transform:translateY(9%)}
+.sw:hover{transform:translateY(3%)}.sw[aria-pressed=true]{transform:none;box-shadow:inset 0 0 0 5px #fff}
+.sw::after{opacity:.75}
+
+/* services: panels that open */
+.tiles{display:flex;gap:10px;height:clamp(520px,76vh,820px)}
+.tile,.tile:nth-child(n){position:relative;flex:1 1 0;min-width:0;overflow:hidden;color:#fff;background:var(--ink);border-radius:var(--nail);transition:flex-grow .8s var(--ease),border-radius .8s var(--ease)}
+.pic,.tile:nth-child(-n+2) .pic{position:absolute;inset:0;height:100%}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 35%,#000c)}
+.pic img{position:absolute;left:50%;top:0;width:max(100%,620px);max-width:none;transform:translateX(-50%)}.tile:hover .pic img{transform:translateX(-50%) scale(1.04)}
+.tile h3{position:absolute;left:0;right:0;bottom:26px;margin:0 auto;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;line-height:1.2;width:max-content}
+html:is([lang=ko],[lang=ja],[lang=zh]) .tile h3{transform:none}
+.tile p,.tile .more{position:absolute;left:32px;width:min(400px,31vw);max-width:none;opacity:0;color:#fff;transition:opacity .25s}
+.tile p{bottom:70px}.tile .more{bottom:30px;margin:0}.tile:hover .more{color:#fff}
+.tile:is(:hover,:focus-visible),.tiles:not(:has(.tile:is(:hover,:focus-visible))) .tile:first-child{flex-grow:5.2;border-radius:270px 270px 0 0}
+.tile:is(:hover,:focus-visible) h3,.tiles:not(:has(.tile:is(:hover,:focus-visible))) .tile:first-child h3{writing-mode:horizontal-tb;transform:none!important;left:32px;right:auto;margin:0;bottom:130px;font-size:clamp(34px,3.4vw,54px)}
+.tile:is(:hover,:focus-visible) :is(p,.more),.tiles:not(:has(.tile:is(:hover,:focus-visible))) .tile:first-child :is(p,.more){opacity:1;transition:opacity .4s .35s}
+.tile:focus-visible{outline-offset:-6px;outline-color:#fff}
+
+/* prices, offers */
+.tabs button{font-family:var(--disp);font-size:clamp(25px,2.5vw,40px)}.tabs button.on{color:var(--red)}
+.row{font-size:clamp(18px,1.6vw,24px)}.row .p{font-weight:500}
+#deals{background:var(--ink)}
+.deal .pct{font-family:var(--disp);font-style:italic;font-weight:500;font-size:clamp(108px,23vw,400px);line-height:.92;letter-spacing:-.07em;font-feature-settings:"lnum"}
+.deal span:last-child{margin-top:30px}
+
+/* gallery, reviews, salon */
+.arr button{border-radius:99px}
+.pics{align-items:flex-end}.pics img{border-radius:var(--nail);height:clamp(400px,48vw,740px);width:clamp(270px,31vw,480px)}.pics img:nth-child(even){height:clamp(330px,39vw,600px)}
+.rc:not(:has(>img)){background:var(--red);color:#fff}.rc:not(:has(>img)) :is(.st,.g){color:#fff}
+.rc:not(:has(>img)) p{font-family:var(--disp);font-size:25px;line-height:1.35}
+.rc>img{border-radius:var(--nail)}.rc{background:none}.rc:has(>img) .rb{padding:20px 4px 0}
+.interior>:nth-child(1),.interior>:nth-child(2){border-radius:var(--nail)}
+.visit>img{border-radius:var(--nail)}
+footer{background:var(--red);color:#fff;overflow:hidden;padding-bottom:0}
+.ft{flex-direction:column-reverse;align-items:stretch;gap:48px}.ft p{margin:0!important;font-size:17px}
+footer .fl{align-self:center;margin-bottom:-.02em}footer .lw{font-size:clamp(150px,39vw,720px);line-height:.92;letter-spacing:-.05em}footer .ln{font-size:clamp(20px,3.4vw,60px);margin:0 0 .9em .6em}
+
+@media(max-width:1240px){.links.open{background:var(--red)}.links.open a{font-family:var(--disp);font-weight:500;font-size:clamp(34px,9vw,60px);line-height:1.25;padding:7px 0}}
+@media(max-width:820px){
+ :root{--gap:92px}
+ .hero{grid-template-columns:1fr;grid-template-rows:auto auto minmax(150px,1fr);height:calc(100svh - 64px - 57px);min-height:590px}
+ .hero h1{white-space:normal;font-size:clamp(56px,17.4vw,120px);line-height:.95;padding:14px 0 18px}.hero h1 span{display:block}
+ .hero-t{padding:0 0 22px}.hero p{max-width:none;margin:0 0 16px;font-size:16px}
+ .hero .cta{align-items:stretch;gap:8px}.hero .btn{flex:none;min-height:50px;padding:10px 20px}
+ .hand{margin:0 calc(var(--gut)*-.55)}
+ .sws{height:78vw;gap:7px}
+ .tiles{height:auto;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--gut)*-1);padding:0 var(--gut);scroll-padding-left:var(--gut)}.tiles::-webkit-scrollbar{display:none}
+ .tiles .tile:nth-child(n){flex:0 0 76vw;height:122vw;scroll-snap-align:start;border-radius:var(--nail)!important}
+ .tiles .tile:nth-child(n) .pic{height:100%}.pic img{width:100%}
+ .tiles .tile:nth-child(n) h3{writing-mode:horizontal-tb;transform:none!important;left:22px!important;right:22px!important;width:auto;margin:0;bottom:146px;font-size:32px;white-space:normal}
+ .tiles .tile p,.tiles .tile .more{opacity:1!important;left:22px;right:22px;width:auto}.tile p{bottom:54px;font-size:14.5px;line-height:1.45}.tile .more{bottom:22px}
+ .deals{grid-template-columns:1fr;gap:44px}.deal .pct{font-size:50vw}
+ .pics img{height:112vw;width:76vw}.pics img:nth-child(even){height:96vw}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero h1{animation:rise 1.1s var(--ease) both}
+ .nail{animation:grow 1.3s var(--ease) both;animation-delay:calc(var(--i)*.09s + .1s)}
+ /* a coat of polish slides off each photo */
+ .nail::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,#0003,#fff3 38%,#0000 60%,#0003),var(--c);animation:coat 1.1s var(--ease) calc(var(--i)*.13s + .75s) both}
+ .run div{animation:run 46s linear infinite}
+ .run:hover div{animation-play-state:paused}
+ @supports(animation-timeline:view()){
+  section .tile{animation:none}
+  .intro{animation:fill linear both!important;animation-timeline:view()!important;animation-range:entry 60% cover 58%!important;color:transparent;background:linear-gradient(100deg,var(--red) 50%,#d9d5db 50.1%) 100% 0/220% 100%;-webkit-background-clip:text;background-clip:text}
+  .sw{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  footer .lw{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+  .pics img,.interior>*{animation:open linear both!important;animation-timeline:view()!important;animation-range:entry 0% entry 70%!important}
+ }
+}
+@media(prefers-reduced-motion:reduce){.nail::before{display:none}}
+@keyframes grow{from{transform:translateY(102%)}}
+@keyframes coat{from{transform:none}to{transform:translateY(-102%)}}
+@keyframes run{to{transform:translateX(-100%)}}
+@keyframes fill{to{background-position:0 0}}
+@keyframes up{from{translate:0 60%}}
+@keyframes open{from{clip-path:inset(28% 12% 0 12% round 999px 999px 0 0)}to{clip-path:inset(0 0 0 0 round 0)}}
 </style>
 </head>
 <body>
@@ -291,16 +391,14 @@ body:not(.preview) :is(.ph,figure:has(>.ph)),body:not(.preview) .shotsw:not(:has
 </div></header>
 
 <div class="hero" id="top">
+  <h1><span class="nm">Suzy Nails &amp; Total Care: </span><span>Your beauty, </span><span>our care.</span></h1>
   <div class="hero-t">
-    <h1><span class="nm">Suzy Nails &amp; Total Care</span><span>Your beauty,</span><span>our care.</span></h1>
     <p data-i="hero_text">Nails, foot care, Korean-style barbershop and massage under one roof. For women, men and kids. Open every day.</p>
-    <div class="cta"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/84365628752"><img src="icons/whatsapp.svg" alt=""><span data-i="bk_wa">Book on WhatsApp</span></a><a class="btn line kk" target="_blank" rel="noopener" href="http://pf.kakao.com/_ueJzn/chat"><img src="icons/kakaotalk.svg" alt=""><span data-i="bk_kk">Book on KakaoTalk</span></a></div>
+    <div class="cta"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/84365628752"><img src="icons/whatsapp.svg" alt=""><span data-i="bk_wa">Book on WhatsApp</span></a><a class="btn kk" target="_blank" rel="noopener" href="http://pf.kakao.com/_ueJzn/chat"><img src="icons/kakaotalk.svg" alt=""><span data-i="bk_kk">Book on KakaoTalk</span></a></div>
   </div>
-  <div class="slides" id="heroSlides">
-    <img src="images/nails1.jpg" alt="Gel nail art at Suzy Nails Da Nang" class=""><img src="images/nails2.jpg" alt="Strawberry gel nail art"><img src="images/feet.jpg" alt="Gel toenail art at Suzy Nails Da Nang">
-    <div class="dots" id="heroDots"></div>
-  </div>
+  <div class="hand"><span class="nail" style="--i:0;--h:56%;--c:#c4125f"><img src="images/nails4.jpg" alt="Pink glitter nail art"></span><span class="nail" style="--i:1;--h:82%;--c:#0f5a3c"><video src="video/salon.mp4" poster="video/poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video></span><span class="nail" style="--i:2;--h:100%;--c:#151316"><img src="images/nails2.jpg" alt="Strawberry gel nail art"></span><span class="nail" style="--i:3;--h:86%;--c:#1f3fa6"><img src="images/nails1.jpg" alt="Gel nail art at Suzy Nails Da Nang"></span><span class="nail" style="--i:4;--h:62%;--c:#5f1440"><img src="images/feet.jpg" alt="Gel toenail art at Suzy Nails Da Nang"></span></div>
 </div>
+<div class="run" aria-hidden="true"><div><span data-i="s1">Nail art &amp; gel</span><span data-i="c_scrub">Foot scrub</span><span data-i="fm">Foot massage</span><span data-i="s4">Ear cleaning</span><span data-i="c_sham">Shampoo</span><span data-i="c_shave">Shaving</span><span data-i="c_face">Facial massage</span><span data-i="c_body">Body massage</span></div><div><span data-i="s1">Nail art &amp; gel</span><span data-i="c_scrub">Foot scrub</span><span data-i="fm">Foot massage</span><span data-i="s4">Ear cleaning</span><span data-i="c_sham">Shampoo</span><span data-i="c_shave">Shaving</span><span data-i="c_face">Facial massage</span><span data-i="c_body">Body massage</span></div></div>
 
 <section class="top"><div class="wrap">
   <p class="intro" data-i="hero_intro">With nearly 10 years of experience, Suzy Nails is committed to professional, safe and caring beauty services.</p>
@@ -322,7 +420,11 @@ body:not(.preview) :is(.ph,figure:has(>.ph)),body:not(.preview) .shotsw:not(:has
   </div>
 </div></section>
 
-<div class="vid"><img loading="lazy" src="images/nails4.jpg" alt="Pink glitter nail art"><video src="video/salon.mp4" poster="video/poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="metadata"></video><img loading="lazy" src="images/feet.jpg" alt="Gel toenail art at Suzy Nails Da Nang"></div>
+<!-- Pick a polish: each button changes the colour of the whole site. White text must stay readable on every colour. -->
+<section class="pick" id="colours"><div class="wrap">
+  <h2 data-i="s6">Hundreds of colours</h2><p class="sub" data-i="s6d">Choose from our big collection of gel colours and designs.</p>
+  <div class="sws"><button class="sw" data-c="#b5122e" aria-label="Red" aria-pressed="true" style="--c:#b5122e;--h:72%"></button><button class="sw" data-c="#c4125f" aria-label="Pink" aria-pressed="false" style="--c:#c4125f;--h:88%"></button><button class="sw" data-c="#5f1440" aria-label="Plum" aria-pressed="false" style="--c:#5f1440;--h:100%"></button><button class="sw" data-c="#1f3fa6" aria-label="Blue" aria-pressed="false" style="--c:#1f3fa6;--h:94%"></button><button class="sw" data-c="#0f5a3c" aria-label="Green" aria-pressed="false" style="--c:#0f5a3c;--h:82%"></button><button class="sw" data-c="#151316" aria-label="Black" aria-pressed="false" style="--c:#151316;--h:66%"></button></div>
+</div></section>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" id="lbX" aria-label="Close">✕</button><button class="pv" id="lbP" aria-label="Previous">‹</button><button class="nx" id="lbN" aria-label="Next">›</button>
 <h3 id="lbT"></h3><div class="stage" id="lbS"></div><div class="cnt" id="lbC"></div><div class="thumbs" id="lbTh"></div></div>
@@ -466,10 +568,7 @@ SOCIAL.filter(s=>s.url||s.id).forEach(s=>{const a=document.createElement("a");a.
  box.appendChild(a)});
 popX.onclick=()=>pop.classList.remove("on");pop.onclick=e=>{if(e.target===pop)pop.classList.remove("on")};
 popCopy.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(popId.textContent);popCopy.textContent="✓"};
-const hs=[...document.querySelectorAll("#heroSlides img")],hd=document.getElementById("heroDots");let hi=0;
-hs.forEach((_,i)=>{const b=document.createElement("button");b.ariaLabel="Slide "+(i+1);b.onclick=()=>show(i);hd.appendChild(b)});
-function show(i){hi=i;hs.forEach((im,j)=>im.classList.toggle("on",j===i));[...hd.children].forEach((b,j)=>b.classList.toggle("on",j===i))}
-show(0);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>show((hi+1)%hs.length),6000);
+document.querySelectorAll(".sw").forEach(b=>b.onclick=()=>{document.documentElement.style.setProperty("--red",b.dataset.c);document.querySelector('meta[name=theme-color]').content=b.dataset.c;document.querySelectorAll(".sw").forEach(x=>x.setAttribute("aria-pressed",x===b))});
 document.querySelectorAll(".arr button").forEach((b,i)=>b.onclick=()=>{const r=b.closest("section").querySelector(".rail");r.scrollBy({left:(i%2?1:-1)*r.clientWidth*.7,behavior:"smooth"})});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs button,.tab").forEach(e=>e.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.t).classList.add("on")});
 // ===== Google map (free embed, no API key needed) =====
