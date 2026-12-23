@@ -26,6 +26,7 @@ const alt = Object.entries(pages)
     }, lang);
     const html = await page.evaluate(() => {
       document.querySelectorAll('#social > *, #heroDots > *, #heroSlides .bg, #gmap iframe').forEach(e => e.remove());
+      document.querySelectorAll('[data-v] video').forEach(e => e.remove()); // clips are added when a visitor reaches them
       document.querySelectorAll('.now').forEach(e => { e.textContent = ''; }); // depends on the time of day
       document.querySelectorAll('.walk [style]').forEach(e => ['z-index', 'visibility', 'opacity', 'transform', 'pointer-events'].forEach(k => e.style.removeProperty(k)));
       document.querySelectorAll('#heroSlides img.on').forEach(e => e.classList.remove('on'));
