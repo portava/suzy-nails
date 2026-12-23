@@ -23,7 +23,7 @@ Alternate business name: 수지네일 Suzy Nails & Foot Massage
 - VIP 14-step barbershop full spa, 90 min (foot wash, facial cleansing, nail care, shave, facial massage, cucumber mask, ear cleaning, foot/arm/back massage, shampoo, face wash, head/neck/shoulder massage, hair drying): 400,000
 
 ## Pages
-Website: https://suzynails.salon/
+Website: https://portava.github.io/suzy-nails/
 - English: index.html
 - 한국어: ko.html
 - 中文: zh.html
@@ -39,4 +39,4 @@ Website: https://suzynails.salon/
 - Free 15-minute foot massage with a manicure + pedicure combo
 - Free foot scrub with a pedicure
 
-Public services and prices: https://suzynails.salon/ai.html
+Public services and prices: https://portava.github.io/suzy-nails/ai.html
