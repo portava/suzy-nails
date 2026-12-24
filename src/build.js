@@ -15,12 +15,13 @@ const hreflang = l => (l === 'zh' ? 'zh-Hans' : l);
 const ALTS = LANGS.map(l => [hreflang(l), url(l)]).concat([['x-default', BASE]]);
 const esc = v => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-// TODO: business name, street address and phone for the schema, once they are confirmed.
-// While a value is null it is left out of the schema (never published as a guess).
+// Business name, address and phone for the schema. Name, address and location match the Google Maps listing.
 const NAP = {
-  name: null, // TODO e.g. 'Business name'
-  address: null, // TODO e.g. { '@type': 'PostalAddress', streetAddress: '...', addressLocality: 'Đà Nẵng', addressCountry: 'VN' }
-  telephone: null, // TODO e.g. '+84...'
+  name: '수지네일 Suzy Nails & Foot Massage',
+  alternateName: ['Suzy Nails & Foot Massage', 'Suzy Nails & Total Care', '수지네일'],
+  address: { '@type': 'PostalAddress', streetAddress: '109 Trần Phú', addressLocality: 'Hải Châu', addressRegion: 'Đà Nẵng', postalCode: '550000', addressCountry: 'VN' },
+  geo: { '@type': 'GeoCoordinates', latitude: 16.0689805, longitude: 108.2240131 },
+  telephone: '+84365628752',
 };
 
 // text: the page's own strings (T[lang] in template.html), so the schema matches what visitors read
@@ -29,9 +30,8 @@ function schema(lang, text) {
     .map(([k, price]) => ({ '@type': 'Offer', name: text[k], price, priceCurrency: 'VND' }));
   const other = ['fm', 's4', 'c_shave', 'c_sham', 'c_face', 'c_body']
     .map(k => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: text[k] } }));
-  const known = Object.fromEntries(Object.entries(NAP).filter(([, v]) => v));
   const data = {
-    '@context': 'https://schema.org', '@type': 'NailSalon', '@id': BASE + '#business', ...known,
+    '@context': 'https://schema.org', '@type': 'NailSalon', '@id': BASE + '#business', ...NAP,
     description: text.ld_desc, url: url(lang), logo: BASE + 'brand/logo.png',
     image: ['storefront', 'salon', 'nails1'].map(n => `${BASE}images/${n}.jpg`),
     priceRange: '200,000–550,000 VND', currenciesAccepted: 'VND',
@@ -42,9 +42,7 @@ function schema(lang, text) {
     knowsLanguage: LANGS, foundingDate: '2019',
     hasOfferCatalog: { '@type': 'OfferCatalog', name: text.svc_title, itemListElement: [...priced, ...other] },
   };
-  const todo = Object.keys(NAP).filter(k => !NAP[k]);
-  return (todo.length ? `<!-- TODO schema: ${todo.join(', ')} not confirmed yet. Set in NAP in src/build.js, then rebuild. -->\n` : '')
-    + `<script type="application/ld+json">\n${JSON.stringify(data, null, 1).replace(/</g, '\\u003c')}\n</script>`;
+  return `<script type="application/ld+json">\n${JSON.stringify(data, null, 1).replace(/</g, '\\u003c')}\n</script>`;
 }
 
 (async () => {
@@ -73,7 +71,7 @@ function schema(lang, text) {
       `<meta property="og:url" content="${url(lang)}">`, `<meta property="og:title" content="${title}">`,
       `<meta property="og:description" content="${desc}">`, `<meta property="og:locale" content="${LOC[lang]}">`,
       ...LANGS.filter(l => l !== lang).map(l => `<meta property="og:locale:alternate" content="${LOC[l]}">`),
-      `<meta property="og:site_name" content="Suzy Nails &amp; Total Care">`,
+      `<meta property="og:site_name" content="Suzy Nails &amp; Foot Massage">`,
       `<meta name="twitter:card" content="summary_large_image">`, `<meta name="twitter:title" content="${title}">`,
       `<meta name="twitter:description" content="${desc}">`, `<meta name="twitter:image" content="${BASE}images/storefront.jpg">`].join('\n');
     const out = html.replace('<!--ALT_LINKS-->', () => seo).replace('<!--SCHEMA-->', () => schema(lang, text))

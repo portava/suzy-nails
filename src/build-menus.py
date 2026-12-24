@@ -16,12 +16,12 @@ for lang in LANGS:
     source = (ROOT / home.strip("/") / "index.html").read_text()
     section = '<section id="prices"' + source.split('<section id="prices"', 1)[1].split("</section>", 1)[0] + "</section>"
     menu = ET.fromstring(section)
-    title = "Suzy Nails &amp; Total Care — " + escape(menu.find(".//h2").text)
+    title = "Suzy Nails &amp; Foot Massage — " + escape(menu.find(".//h2").text)
     nav = " · ".join(f'<a lang="{code}" href="{menu_file(code)}">{name}</a>' for code, name in LANGS.items())
     lines = [f'<!doctype html><html lang="{lang}"><meta charset="utf-8">',
              '<meta name="viewport" content="width=device-width, initial-scale=1">',
              f'<title>{title}</title><main><h1>{title}</h1>',
-             '<p>수지네일 Suzy Nails &amp; Foot Massage<br>109 Trần Phú, Đà Nẵng</p>', f'<nav>{nav}</nav>',
+             '<p>수지네일 Suzy Nails &amp; Foot Massage<br>109 Trần Phú, Hải Châu, Đà Nẵng 550000</p>', f'<nav>{nav}</nav>',
              f'<p>{escape(menu.find(".//p").text)}</p>']
     for button in menu.findall(".//button"):
         lines.extend([f"<h2>{escape(button.text)}</h2>", "<ul>"])
