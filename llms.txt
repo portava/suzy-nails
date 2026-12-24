@@ -24,11 +24,11 @@ Alternate business name: 수지네일 Suzy Nails & Foot Massage
 
 ## Pages
 Website: https://suzynails.salon/
-- English: index.html
-- 한국어: ko.html
-- 中文: zh.html
-- 日本語: ja.html
-- Tiếng Việt: vi.html
+- English: https://suzynails.salon/
+- 한국어: https://suzynails.salon/ko/
+- 中文: https://suzynails.salon/zh/
+- 日本語: https://suzynails.salon/ja/
+- Tiếng Việt: https://suzynails.salon/vi/
 
 ## Discounts
 - Returning customers: 10% off
