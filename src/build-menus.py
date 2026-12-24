@@ -12,8 +12,8 @@ def menu_file(lang):
 
 
 for lang in LANGS:
-    home = "index.html" if lang == "en" else f"{lang}.html"
-    source = (ROOT / home).read_text()
+    home = "/" if lang == "en" else f"/{lang}/"
+    source = (ROOT / home.strip("/") / "index.html").read_text()
     section = '<section id="prices"' + source.split('<section id="prices"', 1)[1].split("</section>", 1)[0] + "</section>"
     menu = ET.fromstring(section)
     title = "Suzy Nails &amp; Total Care — " + escape(menu.find(".//h2").text)
@@ -29,7 +29,7 @@ for lang in LANGS:
         for row in group.findall("div"):
             label, price = row.findall("span")
             name = label.text or label.find("span").text
-            amount = escape("".join(price.itertext()) if len(price) == 0 else price[-1].tail)
+            amount = escape("".join(price.itertext()) if len(price) == 0 else price.find("span[@class='cur']/span").tail.strip())
             description = label.find("small")
             detail = "" if description is None else f"<br>{escape(description.text)}"
             lines.append(f"<li>{escape(name)} — {amount}{detail}</li>")
